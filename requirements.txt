@@ -1,0 +1,4 @@
+# requirements.txt
+%%writefile requirements.txt
+streamlit
+yt-dlp
